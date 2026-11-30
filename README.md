@@ -3,7 +3,7 @@
 **Efficient and Reliable Machine Learning**  
 Data Science, University of Wisconsin-Madison
 
-I study how to make machine-learning systems more efficient without losing the computations and representations that matter for their behavior. My work spans numerical precision, inverse vision, neural operators, and mechanistic interpretability. I also contribute to diffusion-based reconstruction research in Professor Grigoris Chrysos's group at UW-Madison.
+I study how to make machine learning systems more efficient while preserving the computations and representations that matter for their behavior. My research spans numerical precision, inverse vision, scientific machine learning, mechanistic interpretability, and AI safety evaluation.
 
 [**Research Résumé**](Chaewon_Yoon_Resume.pdf) · [**Academic CV**](Chaewon_Yoon_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chaewon-yoon-542a14328) · [Hugging Face](https://huggingface.co/melover24) · [Email](mailto:chaewon.yoon.ds@gmail.com)
 
@@ -11,56 +11,98 @@ I study how to make machine-learning systems more efficient without losing the c
 
 > Which computations can we approximate or remove without changing the capabilities we need to preserve?
 
-I investigate precision-sensitive operations, model internals, and evaluation methods that reveal when efficiency gains come at a meaningful cost to reliability.
+- **Efficient Machine Learning:** Mixed precision, quantization, activation sparsification, and computationally efficient neural operators.
+- **Mechanistic Interpretability:** Neuron function, causal interventions, attention circuits, and internal representations in language models.
+- **Reliable AI:** Model robustness, evidence auditing, experimental reproducibility, and AI safety evaluation.
+
+## Current Research Affiliations
+
+- **UW-Madison | Professor Grigoris Chrysos's Research Group:** Contributing to diffusion-based reconstruction research.
+- **Wisconsin AI Safety Initiative (WAISI) | Scholars' Projects:** Participating in a mentored AI safety research replication project during Fall 2026, focusing on experimental reproducibility and systematic evaluation. [Research program](https://waisi.org/research)
+- **Wisconsin AI Safety Initiative (WAISI) | Technical AI Safety Fellowship:** Participating in technical discussions and readings on AI safety, model behavior, and alignment. [Fellowship program](https://waisi.org/programs)
 
 ## Publications
 
 **The Measurement Operator Changes Which Bits Matter: Operator-Conditioned Mixed Precision for Inverse Vision**  
 *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027), Algorithms Track. Accepted.*
 
-Introduces Operator-Susceptibility Matching (OSM), which uses information about the sensing operator to select mixed-precision schedules. In a controlled eight-stage study, OSM reduced mean normalized operator-visible regret to **2.7%**, compared with **6.3%** for the best global-static schedule at the same three-stage high-precision budget. A separate native A100 timing experiment recorded **16.4 ms** per reconstruction versus **23.6 ms** for its FP16 reference (**1.44×** speedup). The quality and timing results use distinct evaluation protocols.
+Introduces Operator-Susceptibility Matching (OSM), which uses sensing geometry to select mixed-precision schedules. In a controlled eight-stage study, OSM achieved **2.7% mean normalized operator-visible regret**, compared with **6.3%** for the best global-static schedule at the same three-stage high-precision budget. A separate native A100 timing evaluation measured **16.4 ms** per reconstruction versus **23.6 ms** for its FP16 reference (**1.44× speedup**). The quality and timing evaluations used distinct precision protocols.
 
 [Paper](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Research repository](https://github.com/chaewon-research/operator-conditioned-mixed-precision)
 
 **EvidenceLens: A Declarative Evidence-State Interface for Human-AI Visual Inspection**  
 *ACM UIST Adjunct 2026, poster publication.*
 
-A declarative evidence-state interface for bounded human-AI visual inspection and review.
+Introduces a declarative evidence-state interface for bounded human-AI visual inspection and review, focusing on how evidence is represented and managed during human-AI interaction.
 
 [Publication DOI](https://doi.org/10.1145/3830397.3841901) · [Paper](https://github.com/chaewon-research/evidencelens/blob/main/paper/EvidenceLens_UIST_Adjunct_2026.pdf) · [Repository](https://github.com/chaewon-research/evidencelens)
 
-## Selected Research
+## Selected Preprints
 
-**Quantized Defect Correction for Fractional Neural Operators**  
-Investigates precision-sensitive failures in fractional-PDE neural operators through activation and weight quantization, physics-residual diagnostics, and selective defect correction with numerical and hardware evaluations.
+**Conditional Precision Bottlenecks and Quantized Defect Correction in Fractional Neural Operators**  
+*Preprint, 2026.*
+
+Investigates precision-sensitive failures in fractional-PDE neural operators through activation and weight quantization, physics-residual diagnostics, and selective defect correction. Experimental evaluations examine out-of-distribution prediction, numerical accuracy, and computational performance.
 
 [Preprint](https://github.com/chaewon-research/qdc-fractional-neural-operators/blob/main/paper/QDC_Fractional_Neural_Operators_Preprint_2026.pdf) · [Code and reproduction](https://github.com/chaewon-research/qdc-fractional-neural-operators) · [Software DOI](https://doi.org/10.5281/zenodo.21977847)
 
 **EvAudit: Latent Proxy-Evidence Auditing for Generative Data Mining**  
-Developed an evidence-auditing framework to filter unsupported claims before downstream use. The public research artifact includes calibration and stability checks, validation utilities, reproducibility scripts, and a 2026 preprint.
+*Preprint, 2026.*
+
+Develops an evidence-auditing framework to filter unsupported claims before downstream use. The research artifact includes calibration and stability checks, validation utilities, and reproducible evaluation protocols.
 
 [Preprint and research artifact](https://github.com/chaewon-research/evaudit) · [Software DOI](https://doi.org/10.5281/zenodo.22026272)
 
-**Multilingual LLM Mechanistic Interpretability**  
-Contributed to Qwen and Llama circuit-discovery studies using activation patching, attention-path interventions, and held-out controls. Additional experiments examine whether language-control mechanisms transfer across model variants.
+## Open-Source Research Contributions
 
-[Qwen circuit study](https://github.com/arjunpil/circuit-targeted-language-intervention-multilingual-llm/pull/3) · [Llama validation](https://github.com/arjunpil/circuit-targeted-language-intervention-multilingual-llm/pull/8) · [Cross-model analysis](https://github.com/arjunpil/LIHA-First-Token-Broadcasters/pull/12)
+### Station House | Marin Neuron Hunt
 
-## Selected Open-Source Research Contributions
+Investigating neuron function, activation sparsity, and mechanistic explanations in Marin 32B.
 
-- **Station House, LLM Consciousness Self-Attribution:** Developed OLMo 3 identity-spoofing elicitation pilots across SFT, DPO, and Instruct, covering 81 recorded conversations across three training stages. Contributed evaluation tooling and grading-context analysis. [Initial pilot](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/7) · [Training-stage extension](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/14) · [Evaluation tooling](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/16)
+- Developed neuron explanations using activation statistics, controlled contrast experiments, and revisions based on experimental findings.
+- Designed a zero-ablation experiment for L40-N10819 and analyzed its robustness across six prompt constructions. The intervention reduced the target token's log probability in 22 of 24 prompts, with a mean reduction larger than those of all 100 sampled random-neuron controls.
+- Conducted context-matched logit lens analysis across four neurons, identifying three activation poles with substantial next-token enrichment after two-token context matching.
+- Designed and implemented a model-wide activation sparsification experiment across all 64 layers. A maintainer-executed evaluation found that retaining the 4,992 largest absolute MLP activations per token and layer increased next-token loss by 5.09%. The result was inconclusive against the prespecified 5% threshold.
+- Extended the experimental runner to preserve random-neuron control sets and their measured effects for subsequent statistical analysis.
 
-- **Station House, Marin Neuron Hunt:** Investigated Marin 32B neuron behavior using activation examples and targeted contrast experiments. Developed and revised neuron explanations through negative-side tests, numeric-context sensitivity checks, and follow-up experiments that refuted earlier hypotheses. Multiple contributions were merged. [Initial explanations](https://github.com/Station-House/marin-neuron-hunt/pull/19) · [Verification experiments](https://github.com/Station-House/marin-neuron-hunt/pull/55) · [Numeric-context tests](https://github.com/Station-House/marin-neuron-hunt/pull/84) · [Revised explanation](https://github.com/Station-House/marin-neuron-hunt/pull/90)
+[Neuron explanations](https://github.com/Station-House/marin-neuron-hunt/pull/19) · [Causal ablation](https://github.com/Station-House/marin-neuron-hunt/pull/254) · [Logit lens analysis](https://github.com/Station-House/marin-neuron-hunt/pull/256) · [Sparsification experiment (open)](https://github.com/Station-House/marin-neuron-hunt/pull/261) · [Experimental results (open)](https://github.com/Station-House/marin-neuron-hunt/pull/266) · [Evaluation infrastructure](https://github.com/Station-House/marin-neuron-hunt/pull/248)
 
-- **Station House, ConspiracyBench:** Contributed a merged, evidence-backed benchmark question and examined benchmark design, duplicate detection, evidence-focused evaluation, and paraphrase robustness. [Merged benchmark contribution](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/77) · [Evaluation proposal](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/441)
+### Multilingual LLM Mechanistic Interpretability
 
-- **Medical-Imaging Robustness Study:** Contributed merged model-training, inference, and evaluation infrastructure, including dataset validation, baseline setup, prediction exports, and an ImageNet-pretrained baseline. [Dataset and training setup](https://github.com/SamsondareHUB/mammography-robustness-study/pull/3) · [Prediction exports](https://github.com/SamsondareHUB/mammography-robustness-study/pull/8) · [Baseline implementation](https://github.com/SamsondareHUB/mammography-robustness-study/pull/10)
+Contributed to English-to-Spanish circuit discovery in Qwen2.5 and Llama-3.2 through exact activation patching, attention-path interventions, and held-out validation. Both studies evaluated frozen attention-head sets on 50 held-out FLORES examples against 100 layer-matched random controls. Additional experiments examined source-to-destination attention paths on separate evaluation sets.
 
-- **StellarResearch, AdaptiveRL:** Added a merged LiDAR noise and dropout robustness benchmark for an adaptive reinforcement-learning project. [Robustness benchmark](https://github.com/StellarResearch/ARL/pull/306)
+[Qwen circuit discovery](https://github.com/arjunpil/circuit-targeted-language-intervention-multilingual-llm/pull/3) · [Llama circuit and path validation](https://github.com/arjunpil/circuit-targeted-language-intervention-multilingual-llm/pull/8)
 
-- **AladdinAI:** Contributed merged session-aware dataset splitting and DOCX parsing fixes. The inline-image ordering fix was recognized by the XERJ Corpus Hub. [Dataset splitting](https://github.com/aliyevaladddin/AladdinAI/pull/929) · [DOCX fix](https://github.com/aliyevaladddin/AladdinAI/pull/974) · [Contributor page](https://hub.xerj.org/contributors/chaewon-research)
+### Station House | LLM Consciousness Self-Attribution
 
-- **CausationEntropy:** Contributed conditional mutual information estimator fixes and Gaussian CMI performance optimization. [CMI fix](https://github.com/Center-For-Complex-Systems-Science/causationentropy/pull/48) · [Optimization](https://github.com/Center-For-Complex-Systems-Science/causationentropy/pull/43)
+Developed OLMo 3 identity-spoofing elicitation pilots across SFT, DPO, and final Instruct checkpoints, covering 81 recorded conversations across three training stages. Evaluated transcript-screening and visualization tools for the project's existing model evaluation pipeline.
+
+[Initial pilot](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/7) · [Training-stage extension](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/14) · [Evaluation tooling](https://github.com/Station-House/LLMConsciousnessSelfAttributionRepo/pull/16)
+
+### Station House | ConspiracyBench
+
+Contributed evidence-backed benchmark content and developed experimental protocols and evaluation tooling to investigate paraphrase sensitivity in LLM judge verdicts. The ongoing study examines response variability, control conditions, and evaluation reliability.
+
+[Merged benchmark contribution](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/77) · [Paraphrase robustness study](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/460)
+
+## Applied AI and Consulting
+
+**Business AI Collective (BAIC), UW-Madison | Forage Kitchen**  
+*Fall 2026*
+
+Collaborating on a semester-long applied AI consulting project for Forage Kitchen through the Business AI Collective at the Wisconsin School of Business.
+
+[Business AI Collective](https://business.wisc.edu/ai/news/introducing-the-business-ai-collective/)
+
+## Research Software and Open-Source Engineering
+
+- **CausationEntropy:** Corrected conditional mutual information estimation and optimized Gaussian CMI using a single joint correlation matrix. The merged optimization achieved **1.87× to 2.59× per-call speedups** across four benchmark configurations while preserving numerical agreement at the recorded precision. [Estimator fix](https://github.com/Center-For-Complex-Systems-Science/causationentropy/pull/48) · [Optimization](https://github.com/Center-For-Complex-Systems-Science/causationentropy/pull/43)
+
+- **Medical-Imaging Robustness Study:** Contributed merged model-training, inference, and evaluation infrastructure, including dataset validation, prediction exports, and an ImageNet-pretrained baseline. [Dataset and training setup](https://github.com/SamsondareHUB/mammography-robustness-study/pull/3) · [Prediction exports](https://github.com/SamsondareHUB/mammography-robustness-study/pull/8) · [Baseline implementation](https://github.com/SamsondareHUB/mammography-robustness-study/pull/10)
+
+- **StellarResearch, AdaptiveRL:** Implemented a LiDAR noise and dropout robustness benchmark for adaptive reinforcement learning. [Merged benchmark](https://github.com/StellarResearch/ARL/pull/306)
+
+- **AladdinAI:** Contributed deterministic session-aware dataset splitting and document-processing reliability improvements. The inline-image ordering fix was recognized by the XERJ Corpus Hub. [Dataset splitting](https://github.com/aliyevaladddin/AladdinAI/pull/929) · [DOCX fix](https://github.com/aliyevaladddin/AladdinAI/pull/974) · [Contributor page](https://hub.xerj.org/contributors/chaewon-research)
 
 ## Selected Presentations
 
@@ -72,7 +114,7 @@ Contributed to Qwen and Llama circuit-discovery studies using activation patchin
 ## Selected Honors & Awards
 
 - **Judge's Choice Award, Most Innovative Track (2026):** $500 prize for [PawSight](https://github.com/chaewon-research/PawSight), UW-Madison Tech Exploration Lab Demo Night.
-- **1st Place, Culver's Business Model Competition (2025):** UW Oshkosh, [CurbMap 360](https://github.com/chaewon-research/curbmap-360). [University feature](https://www.uwosh.edu/today/126855/uwo-student-entrepreneurs-ai-powered-map-for-people-with-mobility-challenges-tops-culver-pitch-contest/).
+- **First Place, Culver's Business Model Competition (2025):** UW Oshkosh, [CurbMap 360](https://github.com/chaewon-research/curbmap-360). [University feature](https://www.uwosh.edu/today/126855/uwo-student-entrepreneurs-ai-powered-map-for-people-with-mobility-challenges-tops-culver-pitch-contest/).
 - **Calculus Prize Exam Winner (2025):** $1,000 mathematics scholarship.
 
-More experimental work, preprints, and software are available in my [research repositories](https://github.com/chaewon-research?tab=repositories).
+Additional preprints, experimental results, and research software are available in my [research repositories](https://github.com/chaewon-research?tab=repositories).
