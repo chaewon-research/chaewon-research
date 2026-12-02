@@ -106,8 +106,8 @@ Collaborating on a semester-long applied AI consulting project for Forage Kitche
 
 ## Selected Presentations
 
-- **SIAM Conference on Computational Science and Engineering (CSE27), February 2027:** *NumRank-Go: How Accurate Must a PDE Reference Be to Rank Scientific-ML Models?* Accepted oral presentation, MS195: Bridging Surrogate Modeling, Data Assimilation, and Control under Uncertainty. [Conference program](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=91206)
-- **SIAM Conference on Computational Science and Engineering (CSE27), February 2027:** *Finite-Precision Survival of Structural Guarantees in Neural Operators.* Accepted poster presentation, PP1: Poster Session and Reception. [Conference program](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=92591)
+- **SIAM Conference on Computational Science and Engineering (CSE27), 2027:** *NumRank-Go: How Accurate Must a PDE Reference Be to Rank Scientific-ML Models?* Accepted oral presentation.
+- **SIAM Conference on Computational Science and Engineering (CSE27), 2027:** *Finite-Precision Survival of Structural Guarantees in Neural Operators.* Accepted poster presentation.
 - **16th Annual Plant Sciences Symposium, UW-Madison (2026):** *When Should AI Think More or Measure More?* [Poster](https://github.com/chaewon-research/research-posters/blob/main/Yoon_2026_UW_Madison_Plant_Sciences_Symposium_Poster.pdf)
 - **UW-Madison Sustainability Symposium 2026:** *When Does Better AI Actually Save More Energy? Decision-Aware Adaptive Fidelity for Building Control.* [Poster](https://github.com/chaewon-research/research-posters/blob/main/Yoon_2026_UW_Madison_Sustainability_Symposium_Poster.pdf) · [DOI](https://doi.org/10.5281/zenodo.23750255)
 - **WiSys SPARK Symposium 2026:** *Placement-Aware Quantization for Fractional-PDE Neural Surrogates.* [DOI](https://doi.org/10.5281/zenodo.22044287)
