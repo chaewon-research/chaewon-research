@@ -53,7 +53,7 @@ Develops an evidence-auditing framework to filter unsupported claims before down
 
 [Preprint and research artifact](https://github.com/chaewon-research/evaudit) · [Software DOI](https://doi.org/10.5281/zenodo.22026272)
 
-## Open-Source Research Contributions
+## Research Collaborations and Open-Source Contributions
 
 ### Station House | Marin Neuron Hunt
 
@@ -84,6 +84,12 @@ Developed OLMo 3 identity-spoofing elicitation pilots across SFT, DPO, and final
 Contributed evidence-backed benchmark content and developed experimental protocols and evaluation tooling to investigate paraphrase sensitivity in LLM judge verdicts. The ongoing study examines response variability, control conditions, and evaluation reliability.
 
 [Merged benchmark contribution](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/77) · [Paraphrase robustness study](https://huggingface.co/spaces/Station-house/ConspiracyBench/discussions/460)
+
+### AfriModal AI | Coding Agent Evaluation
+
+Contributed to coding agent evaluation and trajectory analysis in a research collaboration associated with the Google Gemma 4 Developer Agent Competition. Reviewed the multilingual software-issue resource manuscript, clarifying the guarantees of protected-span validation and the handling of rejected records.
+
+[Research resource](https://github.com/afrimodal-ai/swe-multilingual-resource) · [Contributor acknowledgment](https://github.com/afrimodal-ai/swe-multilingual-resource/blob/main/CONTRIBUTORS.md)
 
 ## Applied AI and Consulting
 
