@@ -18,19 +18,27 @@ I study how to make machine learning systems more efficient while preserving the
 ## Current Research Affiliations
 
 - **UW-Madison | Professor Grigoris Chrysos's Research Group:** Contributing to diffusion-based reconstruction research.
-- **Wisconsin AI Safety Initiative (WAISI) | Scholars' Projects:** Participating in a mentored AI safety research replication project during Fall 2026, focusing on experimental reproducibility and systematic evaluation. [Research program](https://waisi.org/research)
+- **Wisconsin AI Safety Initiative (WAISI) | Scholars' Projects, Replication Team 2:** Participating in a mentored AI safety research project focused on reproducing published findings, testing their robustness, and exploring extensions across models or experimental settings (Fall 2026). [Research program](https://waisi.org/research)
 - **Wisconsin AI Safety Initiative (WAISI) | Technical AI Safety Fellowship:** Participating in technical discussions and readings on AI safety, model behavior, and alignment. [Fellowship program](https://waisi.org/programs)
 
 ## Publications
 
 **The Measurement Operator Changes Which Bits Matter: Operator-Conditioned Mixed Precision for Inverse Vision**  
+**Chaewon Yoon** (sole author)  
 *IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027), Algorithms Track. Accepted.*
 
 Introduces Operator-Susceptibility Matching (OSM), which uses sensing geometry to select mixed-precision schedules. In a controlled eight-stage study, OSM achieved **2.7% mean normalized operator-visible regret**, compared with **6.3%** for the best global-static schedule at the same three-stage high-precision budget. A separate native A100 timing evaluation measured **16.4 ms** per reconstruction versus **23.6 ms** for its FP16 reference (**1.44× speedup**). The quality and timing evaluations used distinct precision protocols.
 
 [Paper](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Research repository](https://github.com/chaewon-research/operator-conditioned-mixed-precision)
 
+**What Does an SMT Verdict Establish? Evidence-Grounded Verification of LLM Financial Answers**  
+Samraggi Ghosh, Debela Desalegn Yadeta, **Chaewon Yoon**  
+*AAAI-27 Workshop on Neuro-Symbolic AI in Large Foundation Models (NeSy-FM). Accepted; non-archival.*
+
+Introduces FinEntail-SMT, a neuro-symbolic framework separating evidence grounding, mathematical entailment, and semantic correctness. In a 500-case evaluation, **19.6% of scored SMT PASS cases relied on incorrect formalized values**, revealing limitations of solver-based LLM verification.
+
 **EvidenceLens: A Declarative Evidence-State Interface for Human-AI Visual Inspection**  
+**Chaewon Yoon** (sole author)  
 *ACM UIST Adjunct 2026, poster publication.*
 
 Introduces a declarative evidence-state interface for bounded human-AI visual inspection and review, focusing on how evidence is represented and managed during human-AI interaction.
@@ -93,12 +101,11 @@ Contributed to coding agent evaluation and trajectory analysis in a research col
 
 ## Applied AI and Consulting
 
-**Business AI Collective (BAIC), UW-Madison | Forage Kitchen**  
+**Business AI Collective (BAIC), UW-Madison**  
 *Fall 2026*
 
-Collaborating on a semester-long applied AI consulting project for Forage Kitchen through the Business AI Collective at the Wisconsin School of Business.
-
-[Business AI Collective](https://business.wisc.edu/ai/news/introducing-the-business-ai-collective/)
+- **Forage Kitchen | AI Consulting:** Completed a semester-long consulting project for a ten-location restaurant group, evaluating AI-assisted recruitment, search optimization, technology costs, and implementation strategies. Presented final recommendations as part of the consulting team.
+- **BAIC × AI Hub Mentorship Program:** Selected for the inaugural mentorship cohort and paired with [Siddhartha Agarwal](https://business.wisc.edu/board-member/profile/siddhartha-agarwal/), CEO of JazzXAI and member of the Wisconsin School of Business AI Hub Advisory Board.
 
 ## Research Software and Open-Source Engineering
 
