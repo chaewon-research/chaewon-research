@@ -104,7 +104,7 @@ Contributed to coding agent evaluation and trajectory analysis in a research col
 **Business AI Collective (BAIC), UW-Madison**  
 *Fall 2026*
 
-- **Forage Kitchen | AI Consulting:** Completed a semester-long consulting project for a ten-location restaurant group, evaluating AI-assisted recruitment, search optimization, technology costs, and implementation strategies. Presented final recommendations as part of the consulting team. [Presentation slides](presentations/BAIC_Forage_Kitchen_Presentation.pdf)
+- **Forage Kitchen | AI Consulting:** Completed a semester-long consulting project for a ten-location restaurant group, evaluating AI-assisted recruitment, search optimization, technology costs, and implementation strategies. Presented final recommendations as part of the consulting team. [Presentation slides](consulting/BAIC_Forage_Kitchen_Presentation.pdf)
 - **BAIC × AI Hub Mentorship Program:** Selected for the inaugural mentorship cohort and paired with [Siddhartha Agarwal](https://business.wisc.edu/board-member/profile/siddhartha-agarwal/), CEO of JazzXAI and member of the Wisconsin School of Business AI Hub Advisory Board.
 
 ## Research Software and Open-Source Engineering
