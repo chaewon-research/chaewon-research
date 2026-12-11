@@ -5,7 +5,7 @@ Data Science, University of Wisconsin-Madison
 
 I study how to make machine learning systems more efficient while preserving the computations and representations that matter for their behavior. My research spans numerical precision, inverse vision, scientific machine learning, mechanistic interpretability, and AI safety evaluation.
 
-[**Research Résumé**](Chaewon_Yoon_Resume.pdf) · [**Academic CV**](Chaewon_Yoon_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chaewon-yoon-542a14328) · [Hugging Face](https://huggingface.co/melover24) · [Email](mailto:chaewon.yoon.ds@gmail.com)
+[**Research Résumé**](documents/Chaewon_Yoon_Resume.pdf) · [**Academic CV**](documents/Chaewon_Yoon_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/chaewon-yoon-542a14328) · [Hugging Face](https://huggingface.co/melover24) · [Email](mailto:chaewon.yoon.ds@gmail.com)
 
 ## Research Direction
 
@@ -104,7 +104,7 @@ Contributed to coding agent evaluation and trajectory analysis in a research col
 **Business AI Collective (BAIC), UW-Madison**  
 *Fall 2026*
 
-- **Forage Kitchen | AI Consulting:** Completed a semester-long consulting project for a ten-location restaurant group, evaluating AI-assisted recruitment, search optimization, technology costs, and implementation strategies. Presented final recommendations as part of the consulting team. [Presentation slides](BAIC_Forage_Kitchen_Presentation.pdf)
+- **Forage Kitchen | AI Consulting:** Completed a semester-long consulting project for a ten-location restaurant group, evaluating AI-assisted recruitment, search optimization, technology costs, and implementation strategies. Presented final recommendations as part of the consulting team. [Presentation slides](presentations/BAIC_Forage_Kitchen_Presentation.pdf)
 - **BAIC × AI Hub Mentorship Program:** Selected for the inaugural mentorship cohort and paired with [Siddhartha Agarwal](https://business.wisc.edu/board-member/profile/siddhartha-agarwal/), CEO of JazzXAI and member of the Wisconsin School of Business AI Hub Advisory Board.
 
 ## Research Software and Open-Source Engineering
