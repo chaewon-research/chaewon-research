@@ -29,7 +29,7 @@ I study how to make machine learning systems more efficient while preserving the
 
 Introduces Operator-Susceptibility Matching (OSM), which uses sensing geometry to select mixed-precision schedules. In a controlled eight-stage study, OSM achieved **2.7% mean normalized operator-visible regret**, compared with **6.3%** for the best global-static schedule at the same three-stage high-precision budget. A separate native A100 timing evaluation measured **16.4 ms** per reconstruction versus **23.6 ms** for its FP16 reference (**1.44× speedup**). The quality and timing evaluations used distinct precision protocols.
 
-[Paper](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Research repository](https://github.com/chaewon-research/operator-conditioned-mixed-precision)
+[Paper](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Supplement](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Supplement.pdf) · [Poster](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/WACV2027_Poster.pdf) · [Oral Presentation](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/WACV2027_Oral_Presentation.pdf) · [Research repository](https://github.com/chaewon-research/operator-conditioned-mixed-precision)
 
 **What Does an SMT Verdict Establish? Evidence-Grounded Verification of LLM Financial Answers**  
 Samraggi Ghosh, Debela Desalegn Yadeta, **Chaewon Yoon**  
@@ -119,6 +119,7 @@ Contributed to coding agent evaluation and trajectory analysis in a research col
 
 ## Selected Presentations
 
+- **IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027):** *The Measurement Operator Changes Which Bits Matter: Operator-Conditioned Mixed Precision for Inverse Vision.* Accepted oral and poster presentations. [Slides](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/WACV2027_Oral_Presentation.pdf) · [Poster](https://github.com/chaewon-research/operator-conditioned-mixed-precision/blob/main/WACV2027_Poster.pdf)
 - **SIAM Conference on Computational Science and Engineering (CSE27), 2027:** *NumRank-Go: How Accurate Must a PDE Reference Be to Rank Scientific-ML Models?* Accepted oral presentation.
 - **SIAM Conference on Computational Science and Engineering (CSE27), 2027:** *Finite-Precision Survival of Structural Guarantees in Neural Operators.* Accepted poster presentation.
 - **16th Annual Plant Sciences Symposium, UW-Madison (2026):** *When Should AI Think More or Measure More?* [Poster](https://github.com/chaewon-research/research-posters/blob/main/Yoon_2026_UW_Madison_Plant_Sciences_Symposium_Poster.pdf)
