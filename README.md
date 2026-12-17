@@ -17,7 +17,6 @@ I study how to make machine learning systems more efficient while preserving the
 
 ## Current Research Affiliations
 
-- **UW-Madison | Professor Grigoris Chrysos's Research Group:** Contributing to diffusion-based reconstruction research.
 - **Wisconsin AI Safety Initiative (WAISI) | Scholars' Projects, Replication Team 2:** Participating in a mentored AI safety research project focused on reproducing published findings, testing their robustness, and exploring extensions across models or experimental settings (Fall 2026). [Research program](https://waisi.org/research)
 - **Wisconsin AI Safety Initiative (WAISI) | Technical AI Safety Fellowship:** Participating in technical discussions and readings on AI safety, model behavior, and alignment. [Fellowship program](https://waisi.org/programs)
 
