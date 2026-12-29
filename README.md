@@ -15,10 +15,13 @@ I study how to make machine learning systems more efficient while preserving the
 - **Mechanistic Interpretability:** Neuron function, causal interventions, attention circuits, and internal representations in language models.
 - **Reliable AI:** Model robustness, evidence auditing, experimental reproducibility, and AI safety evaluation.
 
-## Current Research Affiliations
+## Research Affiliations and AI Safety Training
 
-- **Wisconsin AI Safety Initiative (WAISI) | Scholars' Projects, Replication Team 2:** Participating in a mentored AI safety research project focused on reproducing published findings, testing their robustness, and exploring extensions across models or experimental settings (Fall 2026). [Research program](https://waisi.org/research)
-- **Wisconsin AI Safety Initiative (WAISI) | Technical AI Safety Fellowship:** Participating in technical discussions and readings on AI safety, model behavior, and alignment. [Fellowship program](https://waisi.org/programs)
+**Wisconsin AI Safety Initiative (WAISI)**
+
+- **Scholars' Projects, Replication Team 2 (Fall 2026–Present):** Mentored AI safety research focused on reproducibility, robustness, and extensions of published findings. [Research program](https://waisi.org/research)
+- **Technical AI Safety Fellowship (Fall 2026):** Technical readings and discussions on AI safety, model behavior, and alignment. [Fellowship program](https://waisi.org/programs)
+- **Winter Upskilling (December 2026–January 2027):** Accepted into a three-week AI safety educational program involving facilitated discussions and critical analysis of AI safety literature. [WAISI programs](https://waisi.org/programs)
 
 ## Publications
 
